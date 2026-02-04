@@ -10,3 +10,9 @@ navigate to where the file is and unpack it. when unpacking, you might need to i
 ```
 dpkg -i kong_3.9.1_amd64.deb
 ```
+what you need to do next is navigate to the configuration file in `/etc/kong`
+and you will find a file with the name `kong.conf.default` you need to copy it to a file `kong.conf`
+```
+sudo cp kong.conf.default kong.conf
+```
+
